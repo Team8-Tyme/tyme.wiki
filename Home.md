@@ -11,7 +11,7 @@
 
 [5. Technologies](https://github.com/Team8-Tyme/tyme/wiki#2-technologies)
 
-[6. Prioritizaton ](https://github.com/Team8-Tyme/tyme/wiki#2-prioritization)
+[6. Prioritization](https://github.com/Team8-Tyme/tyme/wiki#2-prioritization)
 ## 1. Introduction
 ### Purpose
 ### Scope
