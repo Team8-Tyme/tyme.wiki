@@ -51,15 +51,15 @@ ii. Navigation Bar
 ## 4. Overview
 
 i. Login Page
-* Signup
+ * Signup
 
 ii. Dashboard
-* Board - Tasks
-* Board - Habits
+ * Board - Tasks
+ * Board - Habits
 
 iii. Board Component
-* Add/Remove Tasks
-* Update tasks as habits 
+ * Add/Remove Tasks
+ * Update tasks as habits 
 
 ## 5. Technologies
 
@@ -67,6 +67,7 @@ iii. Board Component
 * React
 * HTML
 * CSS
+* JavaScript
 
 **Back-End**
 * Firebase
