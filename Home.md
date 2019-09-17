@@ -1,17 +1,17 @@
 # TYME
 
 ## Navigation
-[1. Introduction](https://github.com/Team8-Tyme/tyme/wiki#2-introduction)
+[1. Introduction](https://github.com/Team8-Tyme/tyme/wiki#1-introduction)
 
 [2. Description](https://github.com/Team8-Tyme/tyme/wiki#2-description)
 
-[3. Requirements](https://github.com/Team8-Tyme/tyme/wiki#2-requirements)
+[3. Requirements](https://github.com/Team8-Tyme/tyme/wiki#3-requirements)
 
-[4. Overview](https://github.com/Team8-Tyme/tyme/wiki#2-overview)
+[4. Overview](https://github.com/Team8-Tyme/tyme/wiki#4-overview)
 
-[5. Technologies](https://github.com/Team8-Tyme/tyme/wiki#2-technologies)
+[5. Technologies](https://github.com/Team8-Tyme/tyme/wiki#5-technologies)
 
-[6. Prioritization](https://github.com/Team8-Tyme/tyme/wiki#2-prioritization)
+[6. Prioritization](https://github.com/Team8-Tyme/tyme/wiki#6-prioritization)
 ## 1. Introduction
 ### Purpose
 The purpose of this document is to provide a detailed description of the web-based app tyme. The objective of this application is to help users organize their daily tasks. It will illustrate the specifications and requirements for the clients and serve as reference document for the developers.
