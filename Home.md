@@ -38,12 +38,25 @@ The following sections will break down the aspects of tyme and how this web-app 
 * **Eliminate:** Unimportant/Not Urgent quadrant are eliminated  e.g. distractions, leisure
 
 ## 3. Requirements
+
+i. Landing Page
+ * Sign In
+ * Sign Up
+
+ii. Home Page
+ * Dashboard
+
+ii. Navigation Bar
+
 ## 4. Overview
+
 i. Login Page
 * Signup
+
 ii. Dashboard
 * Board - Tasks
 * Board - Habits
+
 iii. Board Component
 * Add/Remove Tasks
 * Update tasks as habits 
