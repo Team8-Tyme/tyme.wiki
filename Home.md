@@ -41,8 +41,7 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 ## 3. Requirements
 
  **Landing Page**
- * Sign In
- * Sign Up
+ * Sign In/Sign Up
 
  **Home Page**
  * Dashboard
@@ -84,3 +83,10 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 * Firebase
 
 ## 6. Prioritization
+### Requirement Priority 
+Priority is based on the complexity of features; the tasks and habit features require the greatest resources and thus priority is placed on their implementation. In terms of cost-value requirement priority is as follows: 
+
+Requirement | Cost-Value Rank
+----------- | ---------------
+Habit-Tracker | 1
+Add/Remove Tasks | 2
