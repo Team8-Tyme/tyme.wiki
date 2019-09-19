@@ -35,7 +35,7 @@ The following sections will break down the aspects of tyme and how this web-app 
 * **Delegate:** Unimportant/Urgent quadrant
 e.g. interruptions, meetings, errands. - LOW PRIORITY
 
-* **Backlog:** All tasks user has inputted
+* **Backlog:** All tasks user has inputted - Has no set deadline
 
 **Habits**
 * Tacks the consecutive days in which the user has done an habit
