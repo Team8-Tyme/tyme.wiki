@@ -73,8 +73,7 @@ _**Board Page**_
  - The user is able see the current board of tasks that are in progress and past boards.
 
 _**Settings**_
- * Notification Manager
- * Customization 
+ * User profile
 
 ## 4. Overview
 
