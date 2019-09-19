@@ -96,6 +96,7 @@ _**Settings**_
 
 **Front-End**
 * React
+* Redux
 * HTML
 * CSS
 * JavaScript
