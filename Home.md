@@ -17,7 +17,7 @@
 The purpose of this document is to provide a detailed description of the web-based app tyme. The objective of this application is to help users organize their daily tasks. It will illustrate the specifications and requirements for the clients and serve as reference document for the developers.
 
 ### Scope
-tyme is a web-based application that allows an individual user to track their tasks and make them a habit. It will combine Kanban work in progress (WIP) visualization with prioritization from the Eisenhower matrix. 
+tyme is a web-based application that allows an individual user to track their tasks and create habits. It will combine Kanban work in progress (WIP) visualization with prioritization from the Eisenhower matrix for the tasks.
 
 ### Overview 
 The following sections will break down the aspects of tyme and how this web-app will implement Kanban and the Eisenhower Matrix. 
@@ -25,7 +25,7 @@ The following sections will break down the aspects of tyme and how this web-app 
 ## 2. Description
 **Kanban**
 
-* Kanban is a workflow management method designed to help you visualize your work, maximize efficiency, and be agile. The Eisenhower integrated Kanban board is basically divided into 4 quadrants: backlog, delegate, and decide and do. Kanban helps you visualize what there is to do and at the same time limits the amount of tasks you place in your "doing" column
+* Kanban is a workflow management method designed to help you visualize your work, maximize efficiency, and be agile. The Eisenhower integrated Kanban board is basically divided into 4 quadrants: backlog, delegate, and decide and do. Kanban helps you visualize what there is to do and at the same time limits the amount of tasks you place in your "do-ing" column. 
 
 **Eisenhower Decision Matrix**
 
@@ -38,6 +38,9 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 
 * **Backlog:** All tasks user has inputted
 
+**Habits**
+* Tacks the consecutive days in which the user has done an habit
+
 ## 3. Requirements
 
  **Landing Page**
@@ -45,11 +48,9 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 
  **Home Page**
  * Dashboard
- 
 
  **Navigation Bar**
- * Search
- * Feature tabs 
+ * Menu icons/tabs 
 
  **Settings**
  * Notification Manager
