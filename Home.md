@@ -25,7 +25,7 @@ The following sections will break down the aspects of tyme and how this web-app 
 ## 2. Description
 **Kanban**
 
-* Kanban is a workflow management method designed to help you visualize your work, maximize efficiency, and be agile. The Kanban board is basically divided in three parts: to do (backlog), doing, and done. Kanban helps you visualize what there is to do and at the same time limits the amount of tasks you place in your "doing" column
+* Kanban is a workflow management method designed to help you visualize your work, maximize efficiency, and be agile. The Eisenhower integrated Kanban board is basically divided into 4 quadrants: backlog, delegate, and decide and do. Kanban helps you visualize what there is to do and at the same time limits the amount of tasks you place in your "doing" column
 
 **Eisenhower Decision Matrix**
 
@@ -36,7 +36,7 @@ The following sections will break down the aspects of tyme and how this web-app 
 * **Delegate:** Unimportant/Urgent quadrant
 e.g. interruptions, meetings, errands. - LOW PRIORITY
 
-* **Eliminate:** Unimportant/Not Urgent quadrant are eliminated  e.g. distractions, leisure
+* **Backlog:** All tasks user has inputted
 
 ## 3. Requirements
 
@@ -67,7 +67,7 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 
  **Board Component**
  * Add/Remove Tasks
- * Update tasks as habits 
+ * Add/Remove Habits
  * Settings
 
 ## 5. Technologies
