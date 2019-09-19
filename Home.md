@@ -58,7 +58,7 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 
 ## 4. Overview
 
- **Login Page**
+ **Landing Page**
  * Signup/Signin
 
  **Dashboard**
