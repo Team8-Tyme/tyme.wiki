@@ -11,7 +11,6 @@
 
 [5. Technologies](https://github.com/Team8-Tyme/tyme/wiki#5-technologies)
 
-[6. Prioritization](https://github.com/Team8-Tyme/tyme/wiki#6-prioritization)
 ## 1. Introduction
 ### Purpose
 The purpose of this document is to provide a detailed description of the web-based app tyme. The objective of this application is to help users organize their daily tasks. It will illustrate the specifications and requirements for the clients and serve as reference document for the developers.
@@ -104,12 +103,3 @@ _**Settings**_
 **Back-End**
 * Google API 
 * Firebase
-
-## 6. Prioritization
-### Requirement Priority 
-Priority is based on the complexity of features; the tasks and habit features require the greatest resources and thus priority is placed on their implementation. In terms of cost-value requirement priority is as follows: 
-
-Requirement | Cost-Value Rank
------------ | ---------------
-Habit-Tracker | 1
-Add/Remove Tasks | 2
