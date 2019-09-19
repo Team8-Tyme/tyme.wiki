@@ -42,17 +42,38 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 * Tacks the consecutive days in which the user has done an habit
 
 ## 3. Requirements
+**User Interface Requirements**
 
- **Landing Page**
+ _**Landing Page**_
  * Sign In/Sign Up
+    - Navigation to the URL, the initial (landing) page will be shown 
 
- **Home Page**
- * Dashboard
+ _**Dashboard**_
+  - Users will be directed to dashboard to add tasks or habits
+  - The page will have the have the users tasks board and habit component information.
+    - The task board will be in quadrants labeled: Do, Decide, Delegate, and Backlog. 
+    - The habit board will contain a target amount of days the user wants to keep up a habit. 
 
- **Navigation Bar**
- * Menu icons/tabs 
+_**Create Tasks**_
+ - Create the tasks in the Backlog quadrant and will be allowed to drag into the other quadrants. 
 
- **Settings**
+_**Create Habits**_
+ - Creating habits will have a modal for the user to input the habit name and target of days. 
+
+ _**Navigation Bar**_
+   - At the top of the page, the navigation bar has login, sign up, or the option to go to the dashboard. 
+   - At the left-side of the page, the side-menu bar contains the board, settings, and user profile icons. 
+
+ _**Signup Page**_
+ - The user is allowed to create an account using their full name, email, and password. 
+
+_**Login Page**_
+ - The user is allowed to login with their email and password they registered with.
+
+_**Board Page**_
+ - The user is able see the current board of tasks that are in progress and past boards.
+
+_**Settings**_
  * Notification Manager
  * Customization 
 
