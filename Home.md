@@ -14,7 +14,7 @@
 ## 1. Introduction
 ### Purpose
 The purpose of this document is to provide a detailed description of the web-based app tyme. Tyme is a productivity app designed to track the habits of users through task management and prioritization. Users will have the ability to add tasks and organize them based on a priority hierarchy. As users complete their tasks, the app will track this completion and generate data for the user to visualize their habits. If used properly, tyme will aid in the difficult process of balancing work and leisure. We hope that tyme will serve as a useful tool to alleviate some of the stresses of time-management in our busy lives. 
-[Back to top](https://github.com/Team8-Tyme/tyme/wiki/Home)
+
 ### Scope
 tyme is a web-based application that allows an individual user to track their tasks and create habits. It will combine Kanban work in progress (WIP) visualization with prioritization from the Eisenhower matrix for the tasks.
 
@@ -24,21 +24,21 @@ The following sections will break down the aspects of tyme and how this web-app 
 ## 2. Description
 **Kanban**
 
-* Kanban is a workflow management method designed to help you visualize your work, maximize efficiency, and be agile. The Eisenhower integrated Kanban board is basically divided into 4 quadrants: backlog, delegate, and decide and do. Kanban helps you visualize what there is to do and at the same time limits the amount of tasks you place in your "do-ing" column. 
+- Kanban is a workflow management method designed to help you visualize your work, maximize efficiency, and be agile. The Eisenhower integrated Kanban board is basically divided into 4 quadrants: backlog, delegate, and decide and do. Kanban helps you visualize what there is to do and at the same time limits the amount of tasks you place in your "do-ing" column. 
 
 **Eisenhower Decision Matrix**
 
-* **Do:** Important/Urgent quadrant are done immediately e.g. crises, deadlines, problems.  – HIGH PRIORITY
+- **Do:** Important/Urgent quadrant are done immediately e.g. crises, deadlines, problems.  – HIGH PRIORITY
 
-* **Decide:** Important/Not Urgent quadrant get a set end date  e.g. planning, projects. – MEDIUM PRIORITY
+- **Decide:** Important/Not Urgent quadrant get a set end date  e.g. planning, projects. – MEDIUM PRIORITY
 
-* **Delegate:** Unimportant/Urgent quadrant
+- **Delegate:** Unimportant/Urgent quadrant
 e.g. interruptions, meetings, errands. - LOW PRIORITY
 
-* **Backlog:** All tasks user has inputted - Has no set deadline
+- **Backlog:** All tasks user has inputted - Has no set deadline
 
 **Habits**
-* Tacks the consecutive days in which the user has done an habit
+- Tracks the consecutive days in which the user has done an habit
 
 ## 3. Requirements
 **User Interface Requirements**
@@ -78,27 +78,27 @@ _**Settings**_
 ## 4. Overview
 
  **Landing Page**
- * Signup/Signin
+ - Signup/Signin
 
  **Dashboard**
- * Board - Tasks
- * Board - Habits
+ - Board - Tasks
+ - Board - Habits
  
 
  **Board Component**
- * Add/Remove Tasks
- * Add/Remove Habits
- * Settings
+ - Add/Remove Tasks
+ - Add/Remove Habits
+ - Settings
 
 ## 5. Technologies
 
 **Front-End**
-* React
-* Redux
-* HTML
-* CSS
-* JavaScript
+- React
+- Redux
+- HTML
+- CSS
+- JavaScript
 
 **Back-End**
-* Google API 
-* Firebase
+- Google API 
+- Firebase
