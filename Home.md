@@ -14,7 +14,7 @@
 ## 1. Introduction
 ### Purpose
 The purpose of this document is to provide a detailed description of the web-based app tyme. Tyme is a productivity app designed to track the habits of users through task management and prioritization. Users will have the ability to add tasks and organize them based on a priority hierarchy. As users complete their tasks, the app will track this completion and generate data for the user to visualize their habits. If used properly, tyme will aid in the difficult process of balancing work and leisure. We hope that tyme will serve as a useful tool to alleviate some of the stresses of time-management in our busy lives. 
-[Back to top](https://github.com/Team8-Tyme/tyme/wiki)
+[Back to top](https://github.com/Team8-Tyme/tyme/wiki/Home)
 ### Scope
 tyme is a web-based application that allows an individual user to track their tasks and create habits. It will combine Kanban work in progress (WIP) visualization with prioritization from the Eisenhower matrix for the tasks.
 
