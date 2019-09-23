@@ -13,7 +13,7 @@
 
 ## 1. Introduction
 ### Purpose
-The purpose of this document is to provide a detailed description of the web-based app tyme. Tyme is a productivity app designed to track the habits of users through task management and prioritization. Users will have the ability to add tasks and organize them based on a priority hierarchy. As users complete their tasks, the app will track this completion and generate data for the user to visualize their habits. If used properly, tyme will aid in the difficult process of balancing work and leisure. We hope that tyme will serve as a useful tool to alleviate some of the stresses of time-management in our busy lives. 
+The purpose of this document is to provide a detailed description of the web-based app tyme. Tyme is a productivity app designed to track the habits of users through task management and prioritization. Users will have the ability to add tasks and organize them based on a priority hierarchy. Users will create a habit goal to measure time spent on tasks. As users complete their tasks, the app will track this completion and generate data for the user to visualize their habits. If used properly, tyme will aid in the difficult process of balancing work and leisure. We hope that tyme will serve as a useful tool to alleviate some of the stresses of time-management in our busy lives. 
 
 ### Scope
 tyme is a web-based application that allows an individual user to track their tasks and create habits. It will combine Kanban work in progress (WIP) visualization with prioritization from the Eisenhower matrix for the tasks.
@@ -38,7 +38,12 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 - **Backlog:** All tasks user has inputted - Has no set deadline
 
 **Habits**
-- Tracks the consecutive days in which the user has done an habit
+- Tracks the consecutive hours/days/weeks in which the user has worked on tasks. Users will work towards an initial set habit goal.                                        //ROW 6
+
+**History**
+- All tasks user has completed/failed                          //ROW 4
+
+***
 
 ## 3. Requirements
 **User Interface Requirements**
@@ -52,15 +57,16 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
   - The page will have the have the users tasks board and habit component information.
     - The task board will be in quadrants labeled: Do, Decide, Delegate, and Backlog. 
     - The habit board will contain a target amount of days the user wants to keep up a habit. 
+  - History page will be available for completed/failed tasks  
 
 _**Create Tasks**_
  - Create the tasks in the Backlog quadrant and will be allowed to drag into the other quadrants. 
 
 _**Create Habits**_
- - Creating habits will have a modal for the user to input the habit name and target of days. 
+ - Creating habits will have a modal for the user to input the habit name and target number of hours/days/weeks. 
 
  _**Navigation Bar**_
-   - At the top of the page, the navigation bar has login, sign up, or the option to go to the dashboard. 
+   - At the top of the page, the navigation bar has logout, or the option to go to the dashboard. 
    - At the left-side of the page, the side-menu bar contains the board, settings, and user profile icons. 
 
  _**Signup Page**_
@@ -73,7 +79,7 @@ _**Board Page**_
  - The user is able see the current board of tasks that are in progress and past boards.
 
 _**Settings**_
- * User profile
+ * User profile and basic customization (color, scheme, notifications, delete account)          //ROW 7
 
 ## 4. Overview
 
@@ -89,6 +95,7 @@ _**Settings**_
  - Add/Remove Tasks
  - Add/Remove Habits
  - Settings
+ - History
 
 ## 5. Technologies
 
