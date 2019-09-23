@@ -76,7 +76,7 @@ _**Login Page**_
  - The user is allowed to login with their email and password they registered with.
 
 _**Board Page**_
- - The user is able see the current board of tasks that are in progress and past boards.
+ - The user is able see the current board of tasks that are in progress and history.
 
 _**Settings**_
  * User profile and basic customization (color, scheme, notifications, delete account)          //ROW 7
@@ -89,13 +89,14 @@ _**Settings**_
  **Dashboard**
  - Board - Tasks
  - Board - Habits
+ - History
  
 
- **Board Component**
+ **Board Components**
  - Add/Remove Tasks
  - Add/Remove Habits
  - Settings
- - History
+ - Completed/failed tasks
 
 ## 5. Technologies
 
