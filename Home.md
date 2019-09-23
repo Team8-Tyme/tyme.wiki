@@ -1,5 +1,8 @@
 # TYME
 
+
+//ROW 2 - WIREFRAME IN README.MD
+
 ## Navigation
 [1. Introduction](https://github.com/Team8-Tyme/tyme/wiki#1-introduction)
 
