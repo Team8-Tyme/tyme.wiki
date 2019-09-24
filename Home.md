@@ -70,7 +70,7 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 
  **ID:FR5: _Navigation Bar_**
    - At the top of the page, the navigation bar has logout, or the option to go to the dashboard. 
-   - At the left-side of the page, the side-menu bar contains the board, settings, and user profile icons. 
+   - At the left-side of the page, the side-menu bar contains the board, settings for user, and history of tasks.
 
  **ID:FR6: _Signup Page_**
  - The user is allowed to create an account using their full name, email, and password. 
