@@ -51,37 +51,37 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 ## 3. Requirements
 **Functional Requirements**
 
- **FR1: _Landing Page_**
+ **ID:FR1: _Landing Page_**
  * Sign In/Sign Up
     - Initial (landing) page will be shown 
 
- **FR2: _Dashboard_**
+ **ID:FR2: _Dashboard_**
   - Users will be directed to dashboard to add tasks or habits
   - The page will have the have the users tasks board and habit component information.
     - The task board will be in quadrants labeled: Do, Decide, Delegate, and Backlog. 
     - The habit board will contain a target amount of days the user wants to keep up a habit. 
   - History page will be available for completed/failed tasks  
 
- **FR3: _Create Tasks_**
+ **ID:FR3: _Create Tasks_**
  - Create the tasks in the Backlog quadrant and will be allowed to drag into the other quadrants. 
 
- **FR4: _Create Habits_**
+ **ID:FR4: _Create Habits_**
  - Creating habits will have a modal for the user to input the habit name and target number of hours/days/weeks. 
 
- **FR5: _Navigation Bar_**
+ **ID:FR5: _Navigation Bar_**
    - At the top of the page, the navigation bar has logout, or the option to go to the dashboard. 
    - At the left-side of the page, the side-menu bar contains the board, settings, and user profile icons. 
 
- **FR6: _Signup Page_**
+ **ID:FR6: _Signup Page_**
  - The user is allowed to create an account using their full name, email, and password. 
 
- **FR7: _Login Page_**
+ **ID:FR7: _Login Page_**
  - The user is allowed to login with their email and password they registered with.
 
- **FR8: _Board Page_**
+ **ID:FR8: _Board Page_**
  - The user is able see the current board of tasks that are in progress and history.
 
- **FR9: _Settings_**
+ **ID:FR9: _Settings_**
  * User profile and basic customization (color, scheme, notifications, delete account)          //ROW 7
 
 ## 4. Overview
