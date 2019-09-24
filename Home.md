@@ -1,5 +1,5 @@
 # TYME
-![tyme wirefreame](wireframe/tyme-wireframe.png)
+![tyme](https://github.com/Team8-Tyme/tyme/blob/master/wireframe/tyme-wireframe.png)
 
 ## Navigation
 [1. Introduction](https://github.com/Team8-Tyme/tyme/wiki#1-introduction)
