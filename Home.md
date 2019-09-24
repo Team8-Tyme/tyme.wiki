@@ -1,7 +1,5 @@
 # TYME
-
-
-//ROW 2 - WIREFRAME IN README.MD
+![tyme wirefreame](wireframe/tyme-wireframe.png)
 
 ## Navigation
 [1. Introduction](https://github.com/Team8-Tyme/tyme/wiki#1-introduction)
