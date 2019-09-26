@@ -25,9 +25,7 @@ The following sections will break down the aspects of tyme and how this web-app 
 ## 2. Description
 **Kanban**
 
-- Kanban is a workflow management method designed to help you visualize your work, maximize efficiency, and be agile. The Eisenhower integrated Kanban board is basically divided into 4 quadrants: backlog, delegate, and decide and do. Kanban helps you visualize what there is to do and at the same time limits the amount of tasks you place in your "do-ing" column.                              
-
-                                                             //ROW 14 -- FIXED GRAMMAR/PHRASING
+- Kanban is a workflow management method designed to help you visualize your work, maximize efficiency, and be agile. The Eisenhower integrated Kanban board is basically divided into 4 quadrants: backlog, delegate, and decide and do. Kanban helps you visualize what there is to do and at the same time limits the amount of tasks you place in your "do-ing" column. //ROW 14 -- FIXED GRAMMAR/PHRASING
 
 **Eisenhower Decision Matrix**
 
@@ -49,7 +47,9 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 ***
 
 ## 3. Requirements
-**Functional Requirements**
+
+<details open>
+<summary>Functional Requirements</summary>
 
  **ID:FR1: _Landing Page_**
  * Sign In/Sign Up
@@ -101,6 +101,9 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
  - Add/Remove Habits
  - Settings
  - Completed/failed tasks
+
+</details>
+
 
 ## 5. Technologies
 
