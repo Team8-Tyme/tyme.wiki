@@ -53,7 +53,7 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 
  **ID:FR1: _Landing Page_**
  * Sign In/Sign Up
-    - Initial (landing) page will be shown 
+    - Initial page (Sign Up Page) will be shown and will link to log in if user has an account
 
  **ID:FR2: _Dashboard_**
   - Users will be directed to dashboard to add tasks or habits
@@ -63,7 +63,7 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
   - History page will be available for completed/failed tasks  
 
  **ID:FR3: _Create Tasks_**
- - Create the tasks in the Backlog quadrant and will be allowed to drag into the other quadrants. 
+ - Creating task will redirect user to Add Task page to create the task with its detail  
 
  **ID:FR4: _Create Habits_**
  - Creating habits will have a modal for the user to input the habit name and target number of hours/days/weeks. 
@@ -79,10 +79,13 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
  - The user is allowed to login with their email and password they registered with.
 
  **ID:FR8: _Board Page_**
+ - The user is able see the current board of tasks that are in progress and previous boards.
+
+ **ID:FR9: _Task Detail Page_**
  - The user is able see the current board of tasks that are in progress and history.
 
- **ID:FR9: _Settings_**
- * User profile and basic customization (color, scheme, notifications, delete account)          //ROW 7
+ **ID:FR10: _Settings_**
+ - User profile      //ROW 7
 
 ## 4. Overview
 
