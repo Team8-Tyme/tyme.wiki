@@ -57,32 +57,32 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 
  **ID:FR2: _Dashboard_**
   - Users will be directed to dashboard to add tasks or habits
-  - The page will have the have the users tasks board and habit component information.
-    - The task board will be in quadrants labeled: Do, Decide, Delegate, and Backlog. 
-    - The habit board will contain a target amount of days the user wants to keep up a habit. 
+  - The page will have the have the users tasks board and habit component information
+    - The task board will be in quadrants labeled: Do, Decide, Delegate, and Backlog
+    - The habit board will contain a target amount of days the user wants to keep up a habit
   - History page will be available for completed/failed tasks  
 
  **ID:FR3: _Create Tasks_**
- - Creating task will redirect user to Add Task page to create the task with its detail  
+ - Creating task will redirect user to Add Task page to create the task with its detail
 
  **ID:FR4: _Create Habits_**
- - Creating habits will have a modal for the user to input the habit name and target number of hours/days/weeks. 
+ - Creating habits will have a modal for the user to input the habit name and target number of hours/days/weeks 
 
  **ID:FR5: _Navigation Bar_**
-   - At the top of the page, the navigation bar has logout, or the option to go to the dashboard. 
-   - At the left-side of the page, the side-menu bar contains the board, settings for user, and history of tasks.
+   - At the top of the page, the navigation bar has logout, or the option to go to the dashboard
+   - At the left-side of the page, the side-menu bar contains the board, settings for user, and history of tasks
 
  **ID:FR6: _Signup Page_**
- - The user is allowed to create an account using their full name, email, and password. 
+ - The user is allowed to create an account using their full name, email, and password
 
  **ID:FR7: _Login Page_**
- - The user is allowed to login with their email and password they registered with.
+ - The user is allowed to login with their email and password they registered with
 
  **ID:FR8: _Board Page_**
- - The user is able see the current board of tasks that are in progress and previous boards.
+ - The user is able see the current board of tasks that are in progress and previous boards
 
  **ID:FR9: _Task Detail Page_**
- - The user is able see the current board of tasks that are in progress and history.
+ - The user is able the task and its detail
 
  **ID:FR10: _Settings_**
  - User profile      //ROW 7
@@ -95,8 +95,6 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
  **Dashboard**
  - Board - Tasks
  - Board - Habits
- - History
- 
 
  **Board Components**
  - Add/Remove Tasks
@@ -114,5 +112,4 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 - JavaScript
 
 **Back-End**
-- Google API 
 - Firebase
