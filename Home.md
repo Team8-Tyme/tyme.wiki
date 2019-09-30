@@ -63,7 +63,7 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
   - History page will be available for completed/failed tasks  
 
  **ID:FR3: _Create Tasks_**
- - Creating task will redirect user to Add Task page to create the task with its detail
+ - Creating task from backlog quadrant will redirect user to Add Task page to create the task with its detail
 
  **ID:FR4: _Create Habits_**
  - Creating habits will have a modal for the user to input the habit name and target number of hours/days/weeks 
