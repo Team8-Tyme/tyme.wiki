@@ -49,43 +49,82 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 ## 3. Requirements
 
 <details open>
+<summary>User Interface Requirements</summary>
+
+**ID:UIR1 - _Landing Page_**
+  - Description: Landing page is shown after naviagting to URL.
+  - Rationale: In order for user to see the page.
+  - Dependency: None 
+
+**ID:UIR2 - _Home Page_**
+  - Description: The user can navigate to the home page to see dashboard of tasks and habits. 
+  - Rationale: In order to see tasks and habits.
+  - Dependency: UIR1
+
+**ID:UIR3 _Sign Up Page_**
+  - Description: The user can sign up using their full name and email.
+  - Rationale: In order to create an account.
+  - Dependency: UIR1
+
+**ID:UIR4 - _Login Page_**
+  - Description: The user can login using their email and password.
+  - Rationale: In order to login to their account.
+  - Dependency:  UIR1, UIR3
+
+**ID:UIR5 - _Dashboard_**
+  - Description: Dashboard will have the users tasks and habits in two separate components.
+  - Rationale: Tasks and habits are displayed for the user. 
+  - Dependency: UIR1, UIR4
+
+**ID:UIR6 - _Create Task Page_**
+  - Description: The user can create a task with the task detail/description.
+  - Rationale: Creating a task for users to complete
+  - Dependency: UIR1, UIR4
+
+**ID:UIR7 - _Existing Boards Page_**
+  - Description: To display previous boards and current boards.
+  - Rationale: In order for user to see previous boards for different purposes.
+  - Dependency: UIR1, UIR4, UIR5, UIR6
+
+**ID:UI8 - _History Page_**
+  - Description: The can see a list of their completed and uncompleted tasks.
+  - Rationale: In order to see what the user has accomplished thus far.
+  - Dependency: UIR1, UIR5, UIR6
+
+**ID:UIR9 - _Navigation Bar_**
+  - Description: Navigation bar is shown for the user when logged in to access dashboard, existing boards, history, and settings.
+  - Rationale: In order for the user to navigate. 
+  - Dependency: UIR1, UIR4 
+</details>
+
+<details open> 
 <summary>Functional Requirements</summary>
 
- **ID:FR1: _Landing Page_**
- * Sign In/Sign Up
-    - Initial page (Sign Up Page) will be shown and will link to log in if user has an account
+ **ID:FR1 - _User Signup_**
+  - Description: User has the ability to create a user profile by signing up.
+  - Rationale: In order for the user to register. 
+  - Dependency: None
 
- **ID:FR2: _Dashboard_**
-  - Users will be directed to dashboard to add tasks or habits
-  - The page will have the have the users tasks board and habit component information
-    - The task board will be in quadrants labeled: Do, Decide, Delegate, and Backlog
-    - The habit board will contain a target amount of days the user wants to keep up a habit
-  - History page will be available for completed/failed tasks  
+ **ID:FR2 - _User Login_**
+  - Description: The user can login to access their account.
+  - Rationale: In order for the user to login.
+  - Dependency: FR1
 
- **ID:FR3: _Create Tasks_**
- - Creating task from backlog quadrant will redirect user to Add Task page to create the task with its detail
+ **ID:FR3 - _Create Tasks_**
+  - Description: Creating task from backlog quadrant will redirect user to Add Task page to create the task with its detail.
+  - Rationale: To create tasks of user.
+  - Dependency: FR1, FR2
 
- **ID:FR4: _Create Habits_**
- - Creating habits will have a modal for the user to input the habit name and target number of hours/days/weeks 
+ **ID:FR4 - _Create Habits_**
+  - Description: Creating habits will have a modal for the user to input the habit name and target number of hours/days/weeks 
+  - Rationale: To create habits of user. 
+  - Dependency: FR1, FR2
 
- **ID:FR5: _Navigation Bar_**
-   - At the top of the page, the navigation bar has logout, or the option to go to the dashboard
-   - At the left-side of the page, the side-menu bar contains the board, settings for user, and history of tasks
-
- **ID:FR6: _Signup Page_**
- - The user is allowed to create an account using their full name, email, and password
-
- **ID:FR7: _Login Page_**
- - The user is allowed to login with their email and password they registered with
-
- **ID:FR8: _Board Page_**
- - The user is able see the current board of tasks that are in progress and previous boards
-
- **ID:FR9: _Task Detail Page_**
- - The user is able the task and its detail
-
- **ID:FR10: _Settings_**
- - User profile      //ROW 7
+ **ID:FR5 - _Modify Quadrant in Task Board_**
+  - Description: The user has the ability to add or remove tasks in the eisenhower board.
+  -  Rationale: To rearrange priority of Tasks
+  - Dependency: FR1, FR3
+</details> 
 
 ## 4. Overview
 
@@ -101,9 +140,6 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
  - Add/Remove Habits
  - Settings
  - Completed/failed tasks
-
-</details>
-
 
 ## 5. Technologies
 
