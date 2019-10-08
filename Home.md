@@ -124,6 +124,16 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
   - Description: The user has the ability to add or remove tasks in the eisenhower board.
   -  Rationale: To rearrange priority of Tasks
   - Dependency: FR1, FR3
+
+ **ID:FR5 - _Modify Quadrant in Task Board_**
+  - Description: The user has the ability to add or remove tasks in the eisenhower board.
+  -  Rationale: To rearrange priority of Tasks
+  - Dependency: FR1, FR3
+
+ **ID:FR6 - _Modify Habits in Habit Board_**
+  - Description: The user has the ability to update their habitin the habit board.
+  -  Rationale: To rearrange priority of Tasks
+  - Dependency: FR1, FR4
 </details> 
 
 ## 4. Overview
