@@ -12,6 +12,8 @@
 
 [5. Technologies](https://github.com/Team8-Tyme/tyme/wiki#5-technologies)
 
+[6. Prioritization] (https://github.com/Team8-Tyme/tyme/wiki#6-prioritization)
+
 ## 1. Introduction
 ### Purpose
 The purpose of this document is to provide a detailed description of the web-based app tyme. Tyme is a productivity app designed to track the habits of users through task management and prioritization. Users will have the ability to add tasks and organize them based on a priority hierarchy. Users will create a habit goal to measure time spent on tasks. As users complete their tasks, the app will track this completion and generate data for the user to visualize their habits. If used properly, tyme will aid in the difficult process of balancing work and leisure. We hope that tyme will serve as a useful tool to alleviate some of the stresses of time-management in our busy lives. 
@@ -157,3 +159,13 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 
 **Back-End**
 - Firebase
+
+
+##  6. Prioritization
+
+**Methodology** 
+
+- Prioritization is dependent on the order of functionality of the tyme web application, as well as inter-dependancy of components. In order to access the application, signup/login is essential, and so these functions are of high priority. The board/task/habit components are the core of the application, and so these functions are also of high priority. Based on order and co-dependency, a prioritization chart can be formed: 
+
+
+
