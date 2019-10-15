@@ -167,5 +167,5 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
 
 - Prioritization is dependent on the order of functionality of the tyme web application, as well as inter-dependancy of components. In order to access the application, signup/login is essential, and so these functions are of high priority. The board/task/habit components are the core of the application, and so these functions are also of high priority. Based on order and co-dependency, a prioritization chart can be formed: 
 
-![dfhgdbx](https://imgur.com/a/fbDXGMk)
+![](https://i.imgur.com/46FUcOd.png)
 
