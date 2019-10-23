@@ -1,7 +1,7 @@
 # TYME
 ![tyme wireframe](https://github.com/Team8-Tyme/tyme/blob/master/diagrams/time-wireframe.png)
 
-## Navigation
+## Navigationhttps://github.com/Team8-Tyme/tyme/wiki/_new
 [1. Introduction](https://github.com/Team8-Tyme/tyme/wiki#1-introduction)
 
 [2. Description](https://github.com/Team8-Tyme/tyme/wiki#2-description)
@@ -13,7 +13,6 @@
 [5. Technologies](https://github.com/Team8-Tyme/tyme/wiki#5-technologies)
 
 [6. Prioritization](https://github.com/Team8-Tyme/tyme/wiki#6-prioritization)
-
 ## 1. Introduction
 ### Purpose
 The purpose of this document is to provide a detailed description of the web-based app tyme. Tyme is a productivity app designed to track the habits of users through task management and prioritization. Users will have the ability to add tasks and organize them based on a priority hierarchy. Users will create a habit goal to measure time spent on tasks. As users complete their tasks, the app will track this completion and generate data for the user to visualize their habits. If used properly, tyme will aid in the difficult process of balancing work and leisure. We hope that tyme will serve as a useful tool to alleviate some of the stresses of time-management in our busy lives. 
