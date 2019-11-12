@@ -1,6 +1,8 @@
 # TYME
 ![tyme wireframe](https://github.com/Team8-Tyme/tyme/blob/master/diagrams/time-wireframe.png)
 
+![tyme classdiagram](
+
 ## Navigation
 [1. Introduction](https://github.com/Team8-Tyme/tyme/wiki#1-introduction)
 
