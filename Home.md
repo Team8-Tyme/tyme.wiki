@@ -26,24 +26,24 @@ The following sections will break down the aspects of tyme and how this web-app 
 ## 2. Description
 **Kanban**
 
-- Kanban is a workflow management method designed to help you visualize your work, maximize efficiency, and be agile. The Eisenhower integrated Kanban board is basically divided into 4 quadrants: backlog, delegate, and decide and do. Kanban helps you visualize what there is to do and at the same time limits the amount of tasks you place in your "do-ing" column. //ROW 14 -- FIXED GRAMMAR/PHRASING
+- Kanban is a workflow management method designed to help you visualize your work, maximize efficiency, and be agile. The Eisenhower integrated Kanban board is basically divided into 4 quadrants: backlog, delegate, and decide and do. Kanban helps you visualize what there is to do and at the same time limits the amount of tasks you place in your "do-ing" column.
 
 **Eisenhower Decision Matrix**
 
-- **Do:** Important/Urgent quadrant are done immediately e.g. crises, deadlines, problems.  – HIGH PRIORITY
+- **Do:** Important/Urgent quadrant are done immediately e.g. crises, deadlines, problems.
 
-- **Decide:** Important/Not Urgent quadrant get a set end date  e.g. planning, projects. – MEDIUM PRIORITY
+- **Decide:** Important/Not Urgent quadrant get a set end date  e.g. planning, projects.
 
 - **Delegate:** Unimportant/Urgent quadrant
-e.g. interruptions, meetings, errands. - LOW PRIORITY
+e.g. interruptions, meetings, errands.
 
 - **Backlog:** All tasks user has inputted - Has no set deadline
 
 **Habits**
-- Tracks the consecutive hours/days/weeks in which the user has worked on tasks. Users will work towards an initial set habit goal.                                        //ROW 6
+- Tracks the consecutive hours/days/weeks in which the user has worked on tasks. Users will work towards an initial set habit goal.
 
 **History**
-- All tasks user has completed/failed                          //ROW 4
+- All tasks user has completed/failed
 
 ***
 
@@ -88,7 +88,7 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
   - Dependency: UIR1, UIR4, UIR5, UIR6
 
 **ID:UI8 - _History Page_**
-  - Description: The can see a list of their completed and uncompleted tasks.
+  - Description: The user can see a list of their completed and uncompleted tasks.
   - Rationale: In order to see what the user has accomplished thus far.
   - Dependency: UIR1, UIR5, UIR6
 
@@ -126,7 +126,12 @@ e.g. interruptions, meetings, errands. - LOW PRIORITY
   -  Rationale: To rearrange priority of Tasks
   - Dependency: FR1, FR3
 
- **ID:FR6 - _Modify Habits in Habit Board_**
+**ID:FR6 - _Notification Tab_**
+  - Description: The can see a list of the tasks they created.
+  - Rationale: In order to see what the user has posted
+  - Dependency: FR3, FR5
+
+ **ID:FR67- _Modify Habits in Habit Board_**
   - Description: The user has the ability to update their habitin the habit board.
   -  Rationale: To rearrange priority of Tasks
   - Dependency: FR1, FR4
