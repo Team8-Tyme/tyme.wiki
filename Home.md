@@ -131,7 +131,7 @@ e.g. interruptions, meetings, errands.
   - Rationale: In order to see what the user has posted
   - Dependency: FR3, FR5
 
- **ID:FR67- _Modify Habits in Habit Board_**
+ **ID:FR7- _Modify Habits in Habit Board_**
   - Description: The user has the ability to update their habitin the habit board.
   -  Rationale: To rearrange priority of Tasks
   - Dependency: FR1, FR4
