@@ -94,7 +94,13 @@ e.g. interruptions, meetings, errands.
   - Rationale: In order to see what the user has accomplished thus far.
   - Dependency: UIR1, UIR5, UIR6
 
-**ID:UIR9 - _Navigation Bar_**
+**ID:UI9 - _Notification Tab_**
+  - Description: The can see a list of the tasks they created.
+  - Rationale: In order to see what the user has posted.
+  - Dependency: UIR1, UIR6
+
+
+**ID:UIR10 - _Navigation Bar_**
   - Description: Navigation bar is shown for the user when logged in to access dashboard, existing boards, history, and settings.
   - Rationale: In order for the user to navigate. 
   - Dependency: UIR1, UIR4 
@@ -127,11 +133,6 @@ e.g. interruptions, meetings, errands.
   - Description: The user has the ability to add or remove tasks in the eisenhower board.
   -  Rationale: To rearrange priority of Tasks
   - Dependency: FR1, FR3
-
-**ID:FR6 - _Notification Tab_**
-  - Description: The can see a list of the tasks they created.
-  - Rationale: In order to see what the user has posted
-  - Dependency: FR3, FR5
 
  **ID:FR7- _Modify Habits in Habit Board_**
   - Description: The user has the ability to update their habitin the habit board.
