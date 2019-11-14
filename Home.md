@@ -168,11 +168,13 @@ e.g. interruptions, meetings, errands.
 - Firebase
 
 
-##  6. Prioritization
+##  6. Project Schedule
 
-**Methodology** 
+**Milestone 1** 
+- Wiki Page
+- Login/Registration Page
 
-- Prioritization is dependent on the order of functionality of the tyme web application, as well as inter-dependancy of components. In order to access the application, signup/login is essential, and so these functions are of high priority. The board/task/habit components are the core of the application, and so these functions are also of high priority. Based on order and co-dependency, a prioritization chart can be formed: 
-
-![](https://i.imgur.com/46FUcOd.png)
-
+**Milestone 2** 
+- Landing Page
+- Task Board component
+- Links to pages
