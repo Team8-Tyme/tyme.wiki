@@ -173,8 +173,10 @@ e.g. interruptions, meetings, errands.
 **Milestone 1** 
 - Wiki Page
 - Login/Registration Page
+- Links to pages
 
 **Milestone 2** 
 - Landing Page
 - Task Board component
-- Links to pages
+- Settings (User info)
+- Notifications 
