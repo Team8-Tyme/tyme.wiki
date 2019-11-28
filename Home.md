@@ -75,18 +75,18 @@ e.g. interruptions, meetings, errands.
   - Dependency:  UIR1, UIR3
 
 **ID:UIR5 - _Dashboard_**
-  - Description: Dashboard will have the users tasks and habits in two separate components.
-  - Rationale: Tasks and habits are displayed for the user. 
+  - Description: Dashboard will have the users tasks board components.
+  - Rationale: Tasks are displayed for the user. 
   - Dependency: UIR1, UIR4
 
 **ID:UIR6 - _Create Task Page_**
   - Description: The user can create a task with the task detail/description.
-  - Rationale: Creating a task for users to complete
+  - Rationale: Creating a task for users to complete.
   - Dependency: UIR1, UIR4
 
-**ID:UIR7 - _Existing Boards Page_**
-  - Description: To display previous boards and current boards.
-  - Rationale: In order for user to see previous boards for different purposes.
+**ID:UIR7 - Habits Board Page_**
+  - Description: To display the board of the users current habits.
+  - Rationale: Habits are displayed for the user.
   - Dependency: UIR1, UIR4, UIR5, UIR6
 
 **ID:UI8 - _History Page_**
@@ -125,7 +125,7 @@ e.g. interruptions, meetings, errands.
   - Dependency: FR1, FR2
 
  **ID:FR4 - _Create Habits_**
-  - Description: Creating habits will have a form the user to input the habit name and target number of hours/days/weeks 
+  - Description: Creating habits will have a form the user to input the habit name. 
   - Rationale: To create habits of user. 
   - Dependency: FR1, FR2
 
