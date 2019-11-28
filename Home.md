@@ -120,12 +120,12 @@ e.g. interruptions, meetings, errands.
   - Dependency: FR1
 
  **ID:FR3 - _Create Tasks_**
-  - Description: Creating task from backlog quadrant will redirect user to Add Task page to create the task with its detail.
+  - Description: Creating task will redirect user to Add Task page to create the task with its detail.
   - Rationale: To create tasks of user.
   - Dependency: FR1, FR2
 
  **ID:FR4 - _Create Habits_**
-  - Description: Creating habits will have a modal for the user to input the habit name and target number of hours/days/weeks 
+  - Description: Creating habits will have a form the user to input the habit name and target number of hours/days/weeks 
   - Rationale: To create habits of user. 
   - Dependency: FR1, FR2
 
@@ -135,7 +135,7 @@ e.g. interruptions, meetings, errands.
   - Dependency: FR1, FR3
 
  **ID:FR7- _Modify Habits in Habit Board_**
-  - Description: The user has the ability to update their habitin the habit board.
+  - Description: The user has the ability to update their habit in the habit board.
   -  Rationale: To rearrange priority of Tasks
   - Dependency: FR1, FR4
 </details> 
