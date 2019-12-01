@@ -180,3 +180,8 @@ e.g. interruptions, meetings, errands.
 - Task Board component
 - Settings (User info)
 - Notifications 
+
+**Milestone 3**
+- Habit component
+- History Page
+- Reformatting & Stylization 
