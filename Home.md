@@ -59,48 +59,42 @@ e.g. interruptions, meetings, errands.
   - Rationale: In order for user to see the page.
   - Dependency: None 
 
-**ID:UIR2 - _Home Page_**
-  - Description: The user can navigate to the home page to see dashboard of tasks and habits. 
-  - Rationale: In order to see tasks and habits.
-  - Dependency: UIR1
-
-**ID:UIR3 _Sign Up Page_**
+**ID:UIR4 _Sign Up Page_**
   - Description: The user can sign up using their full name and email.
   - Rationale: In order to create an account.
   - Dependency: UIR1
 
-**ID:UIR4 - _Login Page_**
+**ID:UIR5 - _Login Page_**
   - Description: The user can login using their email and password.
   - Rationale: In order to login to their account.
   - Dependency:  UIR1, UIR3
 
-**ID:UIR5 - _Dashboard_**
+**ID:UIR6 - _Dashboard_**
   - Description: Dashboard will have the users tasks board components.
   - Rationale: Tasks are displayed for the user. 
   - Dependency: UIR1, UIR4
 
-**ID:UIR6 - _Create Task Page_**
+**ID:UIR7 - _Create Task Page_**
   - Description: The user can create a task with the task detail/description.
   - Rationale: Creating a task for users to complete.
   - Dependency: UIR1, UIR4
 
-**ID:UIR7 - Habits Board Page_**
+**ID:UIR8 - Habits Board Page_**
   - Description: To display the board of the users current habits.
   - Rationale: Habits are displayed for the user.
   - Dependency: UIR1, UIR4, UIR5, UIR6
 
-**ID:UI8 - _History Page_**
+**ID:UI9 - _History Page_**
   - Description: The user can see a list of their completed and uncompleted tasks.
   - Rationale: In order to see what the user has accomplished thus far.
   - Dependency: UIR1, UIR5, UIR6
 
-**ID:UI9 - _Notification Tab_**
+**ID:UI10 - _Notification Tab_**
   - Description: The can see a list of the tasks they created.
   - Rationale: In order to see what the user has posted.
   - Dependency: UIR1, UIR6
 
-
-**ID:UIR10 - _Navigation Bar_**
+**ID:UIR11 - _Navigation Bar_**
   - Description: Navigation bar is shown for the user when logged in to access dashboard, existing boards, history, and settings.
   - Rationale: In order for the user to navigate. 
   - Dependency: UIR1, UIR4 
