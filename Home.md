@@ -165,12 +165,14 @@ e.g. interruptions, meetings, errands.
 - Wiki Page
 - Login/Registration Page
 - Links to pages
+- Template of Dashboard
 
 **Milestone 2** 
 - Landing Page
 - Task Board component
 - Settings (User info)
 - Notifications 
+- Functionality of components
 
 **Milestone 3**
 - Habit component
