@@ -55,7 +55,7 @@ e.g. interruptions, meetings, errands.
 <summary>User Interface Requirements</summary>
 
 **ID:UIR1 - _Landing Page_**
-  - Description: Landing page is shown after naviagting to URL.
+  - Description: Landing page is shown after navigating to URL.
   - Rationale: In order for user to see the page.
   - Dependency: None 
 
