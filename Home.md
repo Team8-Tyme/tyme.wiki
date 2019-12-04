@@ -134,6 +134,17 @@ e.g. interruptions, meetings, errands.
   - Dependency: FR1, FR4
 </details> 
 
+<details open> 
+<summary>Non-Functional Requirements</summary>
+
+ **ID:NFR1 - _User Signup_**
+  - Description: User has the ability to create a user profile by signing up.
+  - Rationale: In order for the user to register. 
+  - Dependency: None
+
+
+</details> 
+
 ## 4. Overview
 
  **Landing Page**
