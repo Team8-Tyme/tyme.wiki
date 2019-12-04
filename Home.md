@@ -142,13 +142,10 @@ e.g. interruptions, meetings, errands.
  **Dashboard**
  - Board - Tasks
  - Board - Habits
-
- **Board Components**
  - Add/Remove Tasks
  - Add/Remove Habits
  - Settings
- - Completed/failed tasks
-
+ - History
 ## 5. Technologies
 
 **Front-End**
