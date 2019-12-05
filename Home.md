@@ -94,7 +94,7 @@ e.g. interruptions, meetings, errands.
   - Dependency: UIR1, UIR5, UIR6
 
 **ID:UI10 - _Notification Tab_**
-  - Description: The can see a list of the tasks they created.
+  - Description: The user can see a list of the tasks they created.
   - Rationale: In order to see what the user has posted.
   - Dependency: UIR1, UIR6
 
@@ -142,7 +142,7 @@ e.g. interruptions, meetings, errands.
 <summary>Non-Functional Requirements</summary>
 
 **ID:NFR1 - Accessibility**
-  - Description: The software is protected from unauthorized access to the system and its stored data.
+  - Description: The software is accessible for users of all backgrounds. The UI is simple and easy to use. 
   - Rationale: The system follows ARIA (Accessible Rich Internet Applications). It is accessible for users with varying capabilities.
 
 **ID:NFR2 - Availability**
