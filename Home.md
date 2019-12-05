@@ -139,10 +139,18 @@ e.g. interruptions, meetings, errands.
 <details open> 
 <summary>Non-Functional Requirements</summary>
 
- **ID:NFR1 - _User Signup_**
-  - Description: User has the ability to create a user profile by signing up.
-  - Rationale: In order for the user to register. 
-  - Dependency: None
+ **ID:NFR1 - Performance**
+  - Description: The time a user interacts with the software's UI, the response should be instant. 
+  - Rationale: The user experience needs to be smooth and seamles.
+
+**ID:NFR2 - Security**
+  - Description: The software is protected from unauthorized access to the system and its stored data.
+  - Rationale: Outside users cannot access any functional component of the system.
+
+**ID:NFR3 - Accessibility**
+  - Description: The oftware is protected from unauthorized access to the system and its stored data.
+  - Rationale: The system follows ARIA (Accessible Rich Internet Applications). It is accessible for users with varying capabilities.
+
 
 
 </details> 
