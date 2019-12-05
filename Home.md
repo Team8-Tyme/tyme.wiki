@@ -5,6 +5,8 @@
 
 ![tyme classdiagram](https://github.com/Team8-Tyme/tyme/blob/master/diagrams/Class%20Diagram%20Tyme.png?raw=true)
 
+![tyme sequence}(https://github.com/Team8-Tyme/tyme/blob/master/diagrams/Sequence%20Diagram.png?raw=true)
+
 ## Navigation
 [1. Introduction](https://github.com/Team8-Tyme/tyme/wiki#1-introduction)
 
