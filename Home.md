@@ -139,19 +139,25 @@ e.g. interruptions, meetings, errands.
 <details open> 
 <summary>Non-Functional Requirements</summary>
 
- **ID:NFR1 - Performance**
+**ID:NFR1 - Accessibility**
+  - Description: The software is protected from unauthorized access to the system and its stored data.
+  - Rationale: The system follows ARIA (Accessible Rich Internet Applications). It is accessible for users with varying capabilities.
+
+**ID:NFR2 - Availability**
+  - Description: New features will not affect current state of the software unless major release.
+  - Rationale: The system’s functionality and services are available for use with all operations despite new features.
+
+ **ID:NFR3 - Performance**
   - Description: The time a user interacts with the software's UI, the response should be instant. 
   - Rationale: The user experience needs to be smooth and seamles.
 
-**ID:NFR2 - Security**
+**ID:NFR4 - Security**
   - Description: The software is protected from unauthorized access to the system and its stored data.
   - Rationale: Outside users cannot access any functional component of the system.
 
-**ID:NFR3 - Accessibility**
-  - Description: The oftware is protected from unauthorized access to the system and its stored data.
-  - Rationale: The system follows ARIA (Accessible Rich Internet Applications). It is accessible for users with varying capabilities.
-
-
+**ID:NFR5 - Scalability**
+  - Description: The system's attendancy limit should support up to 100+ users at a time.
+  - Rationale:  The system must grow without negative influence on its performance.
 
 </details> 
 
@@ -164,7 +170,7 @@ e.g. interruptions, meetings, errands.
  - Board - Tasks
  - Board - Habits
  - Add/Remove Tasks
- - Add/Remove Habits
+ - Add/View Habits
  - Settings
  - History
 ## 5. Technologies
