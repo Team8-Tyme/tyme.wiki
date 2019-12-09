@@ -14,6 +14,9 @@
 [6. Diagrams](https://github.com/Team8-Tyme/tyme/wiki#6-diagrams)
 
 [7. Prioritization](https://github.com/Team8-Tyme/tyme/wiki#7-prioritization)
+
+***
+
 ## 1. Introduction
 ### Purpose
 The purpose of this document is to provide a detailed description of the web-based app tyme. Tyme is a productivity app designed to track the habits of users through task management and prioritization. Users will have the ability to add tasks and organize them based on a priority hierarchy. Users will create a habit goal to measure time spent on tasks. As users complete their tasks, the app will track this completion and generate data for the user to visualize their habits. If used properly, tyme will aid in the difficult process of balancing work and leisure. We hope that tyme will serve as a useful tool to alleviate some of the stresses of time-management in our busy lives. 
@@ -23,6 +26,8 @@ tyme is a web-based application that allows an individual user to track their ta
 
 ### Overview 
 The following sections will break down the aspects of tyme and how this web-app will implement Kanban and the Eisenhower Matrix. 
+
+***
 
 ## 2. Description
 **Kanban**
@@ -158,6 +163,8 @@ e.g. interruptions, meetings, errands.
 
 </details> 
 
+***
+
 ## 4. Overview
 
  **Landing Page**
@@ -170,6 +177,9 @@ e.g. interruptions, meetings, errands.
  - Add/View Habits
  - Settings
  - History
+
+***
+
 ## 5. Technologies
 
 **Front-End**
@@ -181,6 +191,8 @@ e.g. interruptions, meetings, errands.
 
 **Back-End**
 - Firebase
+
+***
 
 ##  6. Diagrams
 ![tyme wireframe](https://github.com/Team8-Tyme/tyme/blob/master/diagrams/tyme-wireframe.png)
