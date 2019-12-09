@@ -203,6 +203,8 @@ e.g. interruptions, meetings, errands.
 
 ![tyme sequence](https://github.com/Team8-Tyme/tyme/blob/master/diagrams/Sequence%20Diagram.png?raw=true)
 
+***
+
 ##  7. Project Schedule
 **Milestone 1** 
 - Wiki Page
