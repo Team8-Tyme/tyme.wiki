@@ -1,5 +1,5 @@
 # TYME
-![tyme wireframe](https://github.com/Team8-Tyme/tyme/blob/master/diagrams/time-wireframe.png)
+![tyme wireframe](https://github.com/Team8-Tyme/tyme/blob/master/diagrams/tyme-wireframe.png)
 
 ![tyme usecase](https://github.com/Team8-Tyme/tyme/blob/master/diagrams/usecase.png?raw=true)
 
